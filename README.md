@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36622992/README.md)
 # Othello-GPT: Emergent World Representations
 
 An independent PyTorch and TransformerLens replication of:
