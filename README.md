@@ -38,8 +38,12 @@ A successful example reduced the legal-move-set error from **4 to 0**.
 Individual disc representations are modified to measure their effect on a selected move's probability. Saliency analysis is performed using both synthetic and championship-trained Othello-GPT models.
 
 <p align="center">
-  <img src="assets/saliency_maps.png" alt="Othello-GPT latent saliency maps" width="850">
+ <img width="783" height="783" alt="Screenshot From 2026-12-21 01-22-46" src="https://github.com/user-attachments/assets/3f76a9e2-98da-4127-ad54-99b3e0f20b05" />
 </p>
+
+
+
+
 
 The maps reveal sensitivity to capture-related squares and more distant board relationships. The championship model was also evaluated on 100 held-out midgame positions from 2025 tournament games, achieving **87% top-1 move legality**.
 
